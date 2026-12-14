@@ -61,6 +61,7 @@ Pull requests are welcome.
 * [Nix (nil)](https://github.com/oxalica/nil)
 * [OCaml](https://github.com/ocaml/ocaml-lsp)
 * [Pascal (pascal-lsp)](https://github.com/arjanadriaanse/pascal-language-server)
+* [Perl (PerlNavigator)](https://github.com/bscan/PerlNavigator)
 * [PHP (phpractor)](https://github.com/phpactor/phpactor)
 * [Powershell](https://github.com/PowerShell/PowerShellEditorServices)
 * [PureScript](https://github.com/nwolverson/purescript-language-server)

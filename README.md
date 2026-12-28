@@ -40,6 +40,7 @@ Pull requests are welcome.
 * [Bash](https://github.com/bash-lsp/bash-language-server)
 * [C++ (ccls)](https://github.com/MaskRay/ccls)
 * [C# (omnisharp-roslyn)](https://github.com/OmniSharp/omnisharp-roslyn)
+* [Caddyfile](https://github.com/JuanTorchia/gmm-caddy-vscode#other-editors-neovim-helix-zed)
 * [Clojure (clojure-lsp)](https://github.com/clojure-lsp/clojure-lsp)
 * [CSS (vscode-css-language-server)](https://github.com/microsoft/vscode/tree/main/extensions/css-language-features/server)
 * [Dart](https://github.com/dart-lang/sdk/tree/master/pkg/analysis_server)
